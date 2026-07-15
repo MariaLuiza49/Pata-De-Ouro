@@ -1,0 +1,60 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+header{
+    display: flex;
+    background-color: #522504 ;
+    flex-direction: row;
+}
+
+.logo-titulo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    
+}
+
+
+.logo-titulo .logo {
+    background-color: white;
+
+}
+
+.logo-titulo .Marca{
+color: white;
+    font-size: 30px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.Navegação {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    a {
+        text-decoration: none;
+        color: white;
+        margin: 0 10px;
+        font-size: 18px;
+    }
+}
+
+.Navegação .Servicos, .Navegação .Sobrenos, .Navegação .Contato {
+    background-color: white; 
+   a {
+        color: #000000; 
+       text-decoration: none; 
+        padding: 5px 10px; 
+        border-radius: 5px;
+}
+
+
